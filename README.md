@@ -1,5 +1,7 @@
 # speech
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/speech&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/speech&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/speech&ref=main&action=deploy)
+
 Hanzo voice on CPU: speech-to-text and text-to-speech behind one OpenAI-shaped
 surface. One Go binary over [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx).
 
